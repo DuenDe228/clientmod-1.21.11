@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "clientmod",
+  "version": "${version}",
+  "name": "ClientMod (DynamicFPS + FriendInv + HeadGear)",
+  "description": "Объединённый мод: подсветка предметов, инвентарь друзей и отображение экипировки над головой. Меню: Alt + O.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": ["clientmod.mixins.json"],
+  "entrypoints": {
+    "main": ["dev.clientmod.friendinv.FriendInvMod"],
+    "client": ["dev.clientmod.ClientMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
